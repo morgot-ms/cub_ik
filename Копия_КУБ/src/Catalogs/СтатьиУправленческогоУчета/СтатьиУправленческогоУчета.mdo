@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="72a0baff-2ba1-4b67-9f0b-7f0c9c4194f2">
+  <producedTypes>
+    <objectType typeId="e1cffe5c-16d6-401d-8219-9f60923e1c16" valueTypeId="dc90e0d1-7b3c-45b1-9889-4dce327d0e4d"/>
+    <refType typeId="5ea8a65d-bed7-4abd-a785-cb361f460a5c" valueTypeId="0e1724e5-479a-465e-8e2b-ffd8987d9652"/>
+    <selectionType typeId="3258ede3-b6d6-4a6d-b931-0638f56a294e" valueTypeId="ce27847d-4cd2-4d29-a5dc-1d1c48590b3f"/>
+    <listType typeId="b988d740-ecf0-47b2-8aa1-cd3a506de8af" valueTypeId="01a9f2e6-60fb-4357-8f3b-1538140b3985"/>
+    <managerType typeId="a761cabc-021e-4869-b68b-7eb0ea0871f8" valueTypeId="b59579c1-3b96-429e-9a00-7b0ac3e55313"/>
+  </producedTypes>
+  <name>СтатьиУправленческогоУчета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статьи управленческого учета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатьиУправленческогоУчета.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СтатьиУправленческогоУчета.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.СтатьиУправленческогоУчета.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.СтатьиУправленческогоУчета.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="88918ae4-15c8-4ea2-983c-c3c7ae485fcd">
+    <name>ВидСтатьи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид статьи</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыСтатей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="298826cf-bbcf-4044-97aa-21d5b09e7ff8">
+    <name>ЭтоКосвенныеРасходы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это косвенные расходы</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="375a6381-fd2b-4064-aae6-5f0a60f22568">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="9b8ea71b-31ef-4434-902b-96d756783215">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="161d79b9-fb44-4937-9aa2-2513b1befe01">
+  <producedTypes>
+    <selectionType typeId="c90283cb-5d67-45f6-9743-68098334639d" valueTypeId="ab7fa5eb-9191-48d1-b136-c92c2f82c251"/>
+    <listType typeId="ba313f77-e2b8-4444-a0c1-58c628fc04d5" valueTypeId="60eac490-fd35-421e-a394-b0e4ffa3908f"/>
+    <managerType typeId="534ec244-4dff-4706-b56c-ae33e7f82563" valueTypeId="deb501a1-d73b-45d1-b3f7-62f8d3775c37"/>
+    <recordSetType typeId="e0faba99-76a8-45b8-983c-9d5e309eda47" valueTypeId="265c5656-0e82-43f3-99da-bc39564c2cbf"/>
+    <recordKeyType typeId="09bdff38-8bcc-4c6c-bb65-88c7957e1238" valueTypeId="48469f8a-b63c-4f94-9953-c02500ae7516"/>
+    <recordType typeId="bce3a3b7-d3a4-4f03-a76b-484ee3932d95" valueTypeId="583015ef-ab0a-411c-9523-28c2dbb42893"/>
+  </producedTypes>
+  <name>ДоходыРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доходы расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultListForm>AccumulationRegister.ДоходыРасходы.Form.ФормаСписка</defaultListForm>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="b950b036-ca1e-41d1-9f4e-6a8d9811f0c6">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="5a295f3b-30c9-42c9-8992-b97f81826087">
+    <name>СуммаДоп</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма (доп.)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="e7efb1ac-d655-4d77-841b-938df41cd333">
+    <name>СуммаКосвенные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма косвенные</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="cec13993-1aa2-4d3f-ba73-eac3e230aa6b">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиУправленческогоУчета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="bea01a0a-0ec6-42d8-90a0-b2bdf33ea4dc">
+    <name>ВидСтатьи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид статьи</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыСтатей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="56709c94-0230-4c01-8abb-bf6a39a69995">
+    <name>Подразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Подразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <forms uuid="5f325a5b-03ce-4948-af6b-f1f4c72a72b0">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:AccumulationRegister>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="96c51df4-3417-45b5-99e0-ad0a92aaa82e">
+  <producedTypes>
+    <selectionType typeId="ae2eef31-6ea1-4cd6-a934-e5394b28b40e" valueTypeId="e5e307a5-9686-42a7-adf6-5845d898ba7f"/>
+    <listType typeId="61d60a92-a411-40f6-814b-249dbc9507b2" valueTypeId="96c6c1f2-edb6-405e-8180-1a417f584c74"/>
+    <managerType typeId="61b0fbdf-c4ac-4f29-995c-7c2d200c2633" valueTypeId="fb059961-8ea3-4430-acf4-78ec849a9c89"/>
+    <recordSetType typeId="fcd82fef-f3d1-449e-b064-6b565e75dc77" valueTypeId="286e1c67-69ae-4430-ad43-87f8f494821f"/>
+    <recordKeyType typeId="81504366-2b9b-417e-8947-a7e5693f3d9c" valueTypeId="fbc46216-a855-43c0-b480-4ddd63a7cc9e"/>
+    <recordType typeId="be68e1ec-d939-4809-90ad-307fc7f51373" valueTypeId="c2a96fdd-d283-4470-8b57-cf5fd1eda389"/>
+  </producedTypes>
+  <name>ПланДоходыРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>План доходы расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="54df1178-db18-4a20-8355-0a4b2cba6ac8">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="b1d587fa-8210-4881-910f-383fd3e738c3">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиУправленческогоУчета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="99acdbba-bb5e-481f-ad30-6932d9e56cb4">
+    <name>ВидСтатьи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид статьи</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыСтатей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="bc9b17fc-5eda-4395-af00-0884f86c08c9">
+    <name>ПериодМесяц</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период месяц</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="4977ffaf-d456-4117-8e57-fce71cc9d0de">
+    <name>Подразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Подразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

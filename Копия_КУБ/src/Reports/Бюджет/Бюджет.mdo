@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3218e375-8505-4caf-807e-d341355d752b">
+  <producedTypes>
+    <objectType typeId="f81413a0-dd34-49a8-bba7-11d1ec33fc05" valueTypeId="bb3e52ef-b2e3-47f4-a606-51610b74c05d"/>
+    <managerType typeId="3a4ba1a1-7ec6-4cfc-99ee-724e5ce25b8d" valueTypeId="10566492-b405-478b-9bf7-f2561ffdf8cd"/>
+  </producedTypes>
+  <name>Бюджет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бюджет</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.Бюджет.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="5bb207bf-a5c2-4057-a124-76511a50efe2">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

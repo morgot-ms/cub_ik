@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2d1ac0fc-2bb2-4c93-8692-2e028d35b8a5">
+  <producedTypes>
+    <objectType typeId="f8b2c166-d912-4c83-b6f3-06658a44c274" valueTypeId="9aa16362-0430-4992-96e2-8497666e253e"/>
+    <refType typeId="08cfd078-38a1-41a2-aad5-a5e83396ee7b" valueTypeId="ab365eb7-d792-4473-b19a-4c1e2c898493"/>
+    <selectionType typeId="7a74a476-acf1-43e6-8a61-6186b5c9b8c0" valueTypeId="e9dd5f53-8448-4445-97d1-7ee9b4e2dbad"/>
+    <listType typeId="def2ea93-bbbf-4014-baf0-73ba33f63a56" valueTypeId="accd8f15-e3cb-43ed-8a95-acfd6dfa040e"/>
+    <managerType typeId="95814d57-c8da-4802-8bb1-83bec9dad4c8" valueTypeId="1b27f43c-0def-468a-b1cd-c7b54affbf2e"/>
+  </producedTypes>
+  <name>Подразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подразделения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Подразделения.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Подразделения.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Подразделения.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="e402672d-2426-4132-8cfc-4c7ddb32ed44">
+    <name>РаспределятьКосвенныеРасходы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Распределять косвенные расходы</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="996ec0e5-14a3-47e6-9891-1502dd85f7de">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

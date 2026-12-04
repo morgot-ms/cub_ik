@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea9b2909-a0c7-4e89-a1b1-29d5ec68b4f2">
+  <producedTypes>
+    <refType typeId="844ea46d-da57-49a6-8747-963f45622160" valueTypeId="97415ccc-4c0e-41ee-ba8d-8d387c082c6b"/>
+    <listType typeId="6d5c1c75-a38b-4370-886a-397b54616357" valueTypeId="e8d290e7-6f4f-4d14-90dd-b6d084e8dca2"/>
+    <managerType typeId="553415c9-c262-45cc-84d6-da72ae983cf5" valueTypeId="7f35d784-dc75-41f8-90b8-02648dae9dc8"/>
+  </producedTypes>
+  <name>ВидыСтатей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды статей</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="3e8077f3-cbad-4956-9542-d63e44be817e">
+    <name>Доход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доход</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7d243e6d-a584-4912-abbf-839b7bb667a8">
+    <name>Расход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расход</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3d34f210-daae-42bf-829a-18bbb3c65f75">
+    <name>Выручка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выручка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f7cda347-fb12-4457-808b-c84b7c9e5d69">
+    <name>Налоги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Налоги</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
