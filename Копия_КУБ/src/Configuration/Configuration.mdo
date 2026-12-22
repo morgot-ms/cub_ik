@@ -41,6 +41,7 @@
   </languages>
   <subsystems>Subsystem.Бюджет</subsystems>
   <roles>Role.ПолныеПрава</roles>
+  <constants>Constant.ДоходПродажСобственногоТовараИзБП</constants>
   <catalogs>Catalog.СтатьиУправленческогоУчета</catalogs>
   <catalogs>Catalog.Подразделения</catalogs>
   <documents>Document.УчетДоходовИРасходов</documents>
